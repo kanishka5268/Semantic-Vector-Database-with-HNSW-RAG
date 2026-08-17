@@ -101,6 +101,27 @@ Semantic-Vector-Database
 
 ![Main Dashboard](screenshots/home.png)
 
+### Search Results
+
+![Search Results](screenshots/search.png)
+
+### Document
+
+![Document](screenshots/document.png)
+
+### AI Chat
+
+![AI Chat](screenshots/ai-chat.png)
+
+### PCA-visualization-of-Query
+
+![PCA-visualization-of-Query](screenshots/Query appears in the PCA plot.png)
+
+### Benchmark
+
+![Benchmark](screenshots/benchmark.png)
+
+
 ---
 
 ## Running the Project

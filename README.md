@@ -99,23 +99,7 @@ Semantic-Vector-Database
 
 ### Main Dashboard
 
-(Add screenshot here)
-
-### Search Results
-
-(Add screenshot here)
-
-### Knowledge Base
-
-(Add screenshot here)
-
-### AI Chat
-
-(Add screenshot here)
-
-### Benchmark
-
-(Add screenshot here)
+![Main Dashboard](screenshots/home.png)
 
 ---
 

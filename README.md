@@ -113,9 +113,9 @@ Semantic-Vector-Database
 
 ![AI Chat](screenshots/ai-chat.png)
 
-### PCA-visualization-of-Query
+### PCA visualization of Query
 
-![PCA-visualization-of-Query](screenshots/Query appears in the PCA plot.png)
+![PCA Visualization of Query](screenshots/pca-query.png)
 
 ### Benchmark
 
